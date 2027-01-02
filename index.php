@@ -25,6 +25,9 @@ $mahasiswa = query("SELECT * FROM mahasiswa");
     <body>
         
         <h1>Daftar Nama Mahasiswa</h1>
+
+        <a href="tambah.php">Tambah Data</a>
+
         <table border="1" cellpadding="10" cellspacing="0">
             <thead>
 
@@ -53,7 +56,7 @@ $mahasiswa = query("SELECT * FROM mahasiswa");
                     <td>
                         <a href="">Edit</a>
                         |
-                        <a href="">Hapus</a>
+                        <a href="hapus.php?id=<?= $mhs["id"] ?>" onclick="return confirm('yakin?');">Hapus</a>
                     </td>
                 </tr>
                 <?php $i++; ?>
